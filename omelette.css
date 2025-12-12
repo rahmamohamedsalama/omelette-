@@ -1,0 +1,183 @@
+
+body {
+    background-color: hsl(30, 54%, 90%);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    margin: 50px 50px 0 50px;
+    padding: 0;
+}
+main {
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.9);
+    padding: 30px;
+    margin: 40px 40px 0 40px; 
+    margin-bottom: none;
+    width: 60%;
+}
+#image1 {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    margin-top: 30px;
+    margin-right: 5px;
+    margin-left: 5px;
+    padding: auto;
+}
+#header {
+    font-size: 36px;
+    font-weight: 700;
+    text-transform: capitalize;
+    color: rgb(18, 17, 16);
+    text-align: left;
+    margin-bottom: 20px;
+    margin-left: 20px;
+}
+#part1 {
+    font-size: 20px;
+    font-weight: 500;
+    color: rgb(50, 49, 48);
+    text-align: left;
+    margin-bottom: 30px;
+    margin-left: 20px;
+}
+#d1 {
+  background-color: rgba(255, 240, 245, 0.7); 
+  border-radius: 20px;
+  padding-bottom: 20px;
+  padding-top: 10px;
+  width: 90%;
+  margin: auto;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+#header1 {
+  color: #7a2048; 
+  font-size: 30px;
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  text-align:left;
+  margin-left: -40px;
+  
+}
+
+#list1 {
+  list-style-type: disc;
+  margin-left: 25px;
+}
+
+#list1 li {
+  color: #555;
+  margin: 8px 0;
+  font-size: 19px;
+  font-weight: 400;
+}
+
+#d2 #header2{
+    color: #7a2048; 
+    font-size: 38px;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    text-align:left;
+    margin-left: 10px;
+}
+
+#list2 {
+  list-style-type: disc;
+  margin-left: 25px;
+}
+
+#list2 li {
+  color: #555;
+  margin: 8px 0;
+  font-size: 18px;
+  font-weight: 400;
+  margin: 8px 0;
+;
+}
+#d3 #header3 {
+  color: #7a2048; 
+  font-size: 38px;
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  text-align: left;
+  margin-left: 10px;
+}
+
+#list3 {
+  list-style-type: decimal;
+  list-style-position: outside;
+  margin-left: 20px;
+  margin-right: 40px; 
+  padding-right: 40px;
+}
+
+#list3 li::marker {
+  color: #7a3e2a; 
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+#list3 li {
+  color: #1d1d1d;
+  margin: 10px 0;
+  font-size: 22px;
+  font-weight: 400;
+  font-family: 'Segoe UI', sans-serif;
+  padding-left: 20px; 
+}
+ 
+footer #header4 {
+    color: #7a2048; 
+    font-size: 40px;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    text-align:left;
+    margin-left: 10px;
+}
+#part2 {
+    font-size: 20px;
+    font-weight: 500;
+    color: rgb(50, 49, 48);
+    margin-bottom: 20px;
+    margin-left: 10px;
+}
+#table1 {
+    width: 95%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    margin-left: 10px;
+}
+ #table1 th, #table1 td {
+    border: 1px solid #252424;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    padding:12px 15px;
+    text-align: left;
+ }
+ 
+#table1 tr:last-child th, #table1 tr:last-child td{
+    border-bottom: none;
+}
+#table1 th {
+    color: #42190a;
+    font-family: 'segoe UI', sans-serif;
+    font-size: 15px;
+}
+#table td{
+    color: #42190a;
+    font-family: 'segoe UI', sans-serif;
+    font-size: 15px;
+}
+#p3 {
+    font-size: 17px;
+    color: #333;
+    text-align: left;
+    margin-left: 10px;
+    font-weight: 300;
+}
